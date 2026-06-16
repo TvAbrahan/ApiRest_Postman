@@ -1,0 +1,20 @@
+{
+    "name": "abrahan/api-rest-jwt",
+    "description": "Laboratorio API REST con JWT",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abrahan",
+            "email": "abrahan.tunon@utp.ac.pa"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^7.1"
+    }
+}
